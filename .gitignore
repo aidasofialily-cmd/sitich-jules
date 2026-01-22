@@ -19,3 +19,27 @@ gradle-app.setting
 .project
 # JDT-specific (Eclipse Java Development Tools)
 .classpath
+
+# Security: Ignore sensitive files
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cert
+*.crt
+secrets/
+credentials/
+
+# Node.js
+node_modules/
+.next/
+out/
+build/
+dist/
+.npm
+.eslintcache
+
+# OS
+.DS_Store
+Thumbs.db
